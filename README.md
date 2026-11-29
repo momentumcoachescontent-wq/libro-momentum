@@ -15,7 +15,7 @@ Destino: `libro.momentumhub.cloud`, servido por el Worker de Cloudflare `libro-m
 | `/recursos/` | Bibliografía, notas y prensa (por completar) |
 | `/descargas/` | Material para lectores (golden ticket). Protegido: solo con enlace firmado |
 | `/descargas/intro/` | La Introducción en PDF (registro de la Introducción). Protegido |
-| `/privacidad/` | Aviso de privacidad (**borrador con datos pendientes**) |
+| `/privacidad/` | Aviso de privacidad |
 | `POST /api/registro` | Recibe los formularios y los reenvía a n8n |
 
 - `public/`: archivos estáticos. Las páginas HTML se generan con `python3 tools/construir.py`; edita el script, no los HTML.
