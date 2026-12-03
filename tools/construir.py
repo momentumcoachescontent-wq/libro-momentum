@@ -50,7 +50,7 @@ def pagina(ruta, titulo, descripcion, cuerpo, indexar=True, actual=""):
 </main>
 <footer class="pie"><div class="ancho">
   <div>
-    <img class="elefante" src="/img/elefante.webp" alt="" width="587" height="412" loading="lazy">
+    <div class="figuras"><img class="elefante" src="/img/elefante.webp" alt="" width="587" height="412" loading="lazy"><img class="toro" src="/img/toro.webp" alt="" width="602" height="412" loading="lazy"></div>
     <p>El toro embiste solo; el elefante se pinta entre dos.</p>
     <p>© 2026 Ernesto Alvarez. Publicado con Momentum Coaches.</p>
   </div>

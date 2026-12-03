@@ -186,7 +186,9 @@ input[type="text"]:focus-visible, input[type="email"]:focus-visible { outline-of
 .pie nav { display: flex; flex-wrap: wrap; gap: 0.4rem 1.4rem; }
 .pie a { color: var(--texto-2); }
 .pie p { margin: 0; }
-.pie .elefante { height: 3.25rem; width: auto; margin-bottom: 0.9rem; }
+.pie .figuras { display: flex; align-items: flex-end; gap: 0.9rem; margin-bottom: 0.9rem; }
+.pie .elefante { height: 3.25rem; width: auto; }
+.pie .toro { height: 2.15rem; width: auto; }
 
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
